@@ -1,6 +1,6 @@
 #Inicio
 * [títulos](https://github.com/EncarnaL/html/wiki/HTML-B%C3%A1sico/_edit)
-* [párrafos](https://github.com/manviny/ifcd0110/wiki/HTML-b%C3%A1sico#p%C3%A1rrafos)  
+* [párrafos](https://github.com/EncarnaL/html/wiki/HTML-B%C3%A1sico/_edit)  
 
 #Títulos
 
