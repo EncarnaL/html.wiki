@@ -11,10 +11,24 @@
    html, body{
    		height: 1500px;
    		}
+   		#intro{
+
+   			background: url(purpalt.png) repeat;
+   			padding: 100px 15px 60px;
+   			color: #fff;
+   			}
+   			.texto-claro{
+   				color: #bfafaf;
+   				font-weight: 0.8em;
+   			}
+   			.tpad{
+   				padding-top: 25px;
+   			}
   </style>
 </head>
 <body>
-<nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+<!-- Navegación: Inicio -->
+<nav class="navbar navbar-default navbar-fixed-top" role="navigation">
 	<div class="navbar-header"> 
 			<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
 				<span class="sr-only"> </span>
@@ -50,11 +64,26 @@
 		</ul>
 	</div>
 </nav>
+<!-- Navegación: Fin -->
 
-<div class="container-fluid">
-  <h1>My First Bootstrap Page</h1>
-  <p>This is some text.</p> 
-</div>
+<!-- Intro: Incio -->
+<div id="intro">
+	<div class="container">
+		<div class="row">
+			<div class="col-xs-3">
+				<img class="img-responsive tpad"  src="moveMe.png">
+
+			</div>		
+			<div class="col-xs-9">
+				<h1>Muevete <span class="texto-claro">tu compañia</span></h1>	
+				<p class"lead">Es un hecho establecido hace demasiado tiempo que un lector se distraerá con el contenido del texto de un sitio mientras que mira su diseño. El punto de usar Lorem Ipsum es que tiene una distribución más o menos normal de las letras, al contrario de usar textos como por ejemplo "Contenido aquí, contenido aquí". </p>
+			</div>		
+		</div>
+
+	</div>
+</div> 
+<!-- Intro: Fin -->
+
 
 </body>
 </html>
