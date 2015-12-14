@@ -2,4 +2,4 @@
 
 2. [Marcas de fuentes y colores](https://github.com/EncarnaL/html/wiki/Marcas-de-fuentes-y-colores)
 
-3.[Navegación] https://github.com/EncarnaL/html/wiki/Navegacion)
+3.[Navegacion]https://github.com/EncarnaL/html/wiki/Navegaci%C3%B3n
