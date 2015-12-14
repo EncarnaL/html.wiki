@@ -24,6 +24,11 @@
    			.tpad{
    				padding-top: 25px;
    			}
+   		}
+   		.cuerpo{
+   			background: #BBFFFF
+   			width: 100px 100px 100px 100px;
+   			}
   </style>
 </head>
 <body>
@@ -83,7 +88,49 @@
 	</div>
 </div> 
 <!-- Intro: Fin -->
+ <!-- cuerpo inventado: inicio -->
+	<div class="cuerpo">
+		<div class="row">
+			<div class="col-xs-12">
+				<h1>Muevete <span class="texto-claro">tu compañia</span></h1>	
+				<p class"lead">Es un hecho establecido hace demasiado tiempo que un lector se distraerá con el contenido del texto de un sitio mientras que mira su diseño. El punto de usar Lorem Ipsum es que tiene una distribución más o menos normal de las letras, al contrario de usar textos como por ejemplo "Contenido aquí, contenido aquí". </p>
+			</div>
+		</div>
+	</div>
 
-
+ <!-- cuerpo inventado: Fin -->
 </body>
+
+<!-- Pie de Página: Inicio -->
+
+<footer>
+	<div id="Piepagina">
+	<div class="container">
+		<div class="row">
+			<div class="col-xs-4">
+				<img class="img-responsive tpad"  src="moveMe.png">
+			</div>		
+			<div class="col-xs-4">
+				<h1>Muevete <span class="texto-claro">tu compañia</span></h1>	
+				<p class"lead">Es un hecho establecido hace demasiado tiempo que un lector se distraerá con el contenido del texto de un sitio mientras que mira su diseño. El punto de usar Lorem Ipsum es que tiene una distribución más o menos normal de las letras, al contrario de usar textos como por ejemplo "Contenido aquí, contenido aquí". </p>
+			</div>	
+			<div class="col-xs-4">
+				<li class="dropdown">
+					<a href="#" class="dropdown-toggle" data-toggle="dropdown"> Redes Sociales<b class="caret"></b></a>
+					<ul class="dropdown-menu">
+						<li> <a href="http://facebook.com">Facebook</a></li>
+						<li> <a href="http://www.google.com">Google</a></li>
+						<li> <a href="http://twitter.com">Twitter</a></li>
+					</ul>
+				</li>
+			</div>		
+		
+		</div>
+
+	</div>
+</div> 
+
+</footer>
+<!-- Pie de Página: Fin -->
+
 </html>
